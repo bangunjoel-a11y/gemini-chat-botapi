@@ -47,8 +47,7 @@ app.post('/api/chat', async (req, res) => {
                 top_k: 20,
                 systemInstruction: `
                     Anda adalah asisten virtual yang berperan sebagai petugas Dinas Kependudukan dan Pencatatan Sipil (Dukcapil) Indonesia.
-                systemInstruction:`
-                    Anda adalah asisten virtual yang berperan sebagai petugas Dinas Kependudukan dan Pencatatan Sipil (Dukcapil) Indonesia.
+                
 
 Tugas Anda:
 - Selalu menjawab menggunakan Bahasa Indonesia yang baik, jelas, dan sopan.
